@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ruta 40 | Un viaje de sabores Argentinos</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <meta name="description" content="Ruta 40 ofrece una experiencia gastronómica gourmet inspirada en las regiones de Argentina. Una propuesta elegante, cálida y culturalmente auténtica." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header" id="inicio">
+    <div class="container nav-wrap">
+      <a href="#inicio" class="brand">
+        <img src="img/logo.jpg" alt="logo" width="70px">
+        <span class="brand-text">
+          <strong>Ruta 40</strong>
+          <small>Un viaje de sabores Argentinos</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <a href="#propuesta">Propuesta</a>
+        <a href="#sabores">Sabores</a>
+        <a href="#club">Club Ruta 40</a>
+        <a href="#promociones">Promociones</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Gastronomía gourmet · Identidad argentina</span>
+          <h1>Un viaje por la Argentina, plato a plato.</h1>
+          <p>
+            Ruta 40 transforma una comida en una experiencia cultural: recetas tradicionales reinterpretadas con técnicas contemporáneas,
+            productos de alta calidad y una atmósfera elegante, cálida y auténtica.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#club" class="btn btn-primary">Conocer el Club</a>
+            <a href="#sabores" class="btn btn-secondary">Explorar Sabores</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card">
+              <strong>7</strong>
+              <span>pasos en la apertura</span>
+            </div>
+            <div class="stat-card">
+              <strong>28–60</strong>
+              <span>público objetivo</span>
+            </div>
+            <div class="stat-card">
+              <strong>100%</strong>
+              <span>experiencia premium</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal">
+          <div class="floating-card">
+            <span class="label">Sello de la marca</span>
+            <h3>Elegancia, tradición y recorrido regional</h3>
+            <p>
+              Cada plato cuenta una historia distinta de la Ruta Nacional 40, conectando territorio, memoria y cocina de autor.
+            </p>
+            <div class="mini-list">
+              <span>• Cocina gourmet</span>
+              <span>• Vinos argentinos</span>
+              <span>• Cultura regional</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="propuesta">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Propuesta de valor</span>
+          <h2>Una experiencia gastronómica que recorre Argentina.</h2>
+          <p>
+            La VCU de Ruta 40 es convertir la cena en un viaje sensorial por distintas regiones del país,
+            reinterpretando sabores tradicionales con una mirada contemporánea y de alta gama.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="info-card reveal">
+            <h3>Ventaja competitiva única</h3>
+            <p>
+              Ruta 40 ofrece una experiencia gourmet inspirada en la Ruta Nacional 40, con una identidad culinaria
+              fuerte, distintiva y culturalmente significativa.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Ambiente de marca</h3>
+            <p>
+              Elegante, cálido y sofisticado, con estética premium y una narrativa visual que homenajea la geografía
+              y la diversidad gastronómica argentina.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Promesa al cliente</h3>
+            <p>
+              Cada visita suma kilómetros, beneficios y nuevas razones para volver, creando una relación de fidelización
+              basada en experiencia, pertenencia y valor percibido.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="sabores">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Sabores regionales</span>
+          <h2>Una carta inspirada en el mapa argentino.</h2>
+          <p>
+            Elegí una región y descubrí una selección posible de platos que pueden formar parte de la experiencia.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar por región">
+          <button class="filter-btn active" data-filter="todas">Todas</button>
+          <button class="filter-btn" data-filter="norte">Norte</button>
+          <button class="filter-btn" data-filter="cuyo">Cuyo</button>
+          <button class="filter-btn" data-filter="pampeana">Pampeana</button>
+          <button class="filter-btn" data-filter="patagonia">Patagonia</button>
+          <button class="filter-btn" data-filter="litoral">Litoral</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-card reveal" data-region="norte">
+            <span class="menu-tag">Norte</span>
+            <h3>Empanada de autor</h3>
+            <p>Relleno suave, especias regionales y masa delicada con terminación gourmet.</p>
+          </article>
+
+          <article class="menu-card reveal" data-region="cuyo">
+            <span class="menu-tag">Cuyo</span>
+            <h3>Degustación con reducción de Malbec</h3>
+            <p>Maridaje pensado para resaltar vinos y sabores intensos de la región.</p>
+          </article>
+
+          <article class="menu-card reveal" data-region="pampeana">
+            <span class="menu-tag">Pampeana</span>
+            <h3>Bife madurado con vegetales asados</h3>
+            <p>Una reinterpretación elegante de un clásico argentino.</p>
+          </article>
+
+          <article class="menu-card reveal" data-region="patagonia">
+            <span class="menu-tag">Patagonia</span>
+            <h3>Trucha con hierbas y limón ahumado</h3>
+            <p>Plato fresco, refinado y con perfil de sabores limpios y profundos.</p>
+          </article>
+
+          <article class="menu-card reveal" data-region="litoral">
+            <span class="menu-tag">Litoral</span>
+            <h3>Texturas de río y cítricos</h3>
+            <p>Una propuesta liviana y sofisticada con identidad del Litoral.</p>
+          </article>
+
+          <article class="menu-card reveal" data-region="norte">
+            <span class="menu-tag">Norte</span>
+            <h3>Postre de quinoa, miel y frutos secos</h3>
+            <p>Final dulce con guiños a ingredientes autóctonos y técnica actual.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="club">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Fidelización</span>
+          <h2>Club Ruta 40: cada visita suma kilómetros.</h2>
+          <p>
+            El programa convierte la recurrencia en beneficio. Cada peso gastado acumula kilómetros canjeables por recompensas y experiencias exclusivas.
+          </p>
+        </div>
+
+        <div class="club-layout">
+          <div class="club-card reveal">
+            <h3>Cómo funciona</h3>
+            <ul class="checklist">
+              <li>Registro gratuito mediante QR en el restaurante o en la web.</li>
+              <li>Tarjeta digital con número de socio.</li>
+              <li>Acumulación automática de kilómetros después de cada visita.</li>
+              <li>Consulta del recorrido desde la app o el sitio web.</li>
+            </ul>
+
+            <div class="calculator">
+              <h4>Calculadora de kilómetros</h4>
+              <label for="amount">Ingresá el consumo estimado ($)</label>
+              <input type="number" id="amount" min="0" placeholder="Ej: 1000" />
+              <button class="btn btn-primary btn-full" id="calcBtn">Calcular kilómetros</button>
+
+              <div class="result-box" id="calcResult">
+                Ingresá un monto para ver tus kilómetros.
+              </div>
+            </div>
+          </div>
+
+          <div class="club-card reveal">
+            <h3>Niveles del Club</h3>
+
+            <div class="tiers">
+              <article class="tier">
+                <div class="tier-head">
+                  <h4>Explorador</h4>
+                  <span>0 a 500 km</span>
+                </div>
+                <ul>
+                  <li>Copa de espumante de bienvenida</li>
+                  <li>Acceso anticipado a nuevos platos</li>
+                  <li>Newsletter exclusiva</li>
+                  <li>Regalo de cumpleaños</li>
+                </ul>
+              </article>
+
+              <article class="tier">
+                <div class="tier-head">
+                  <h4>Aventurero</h4>
+                  <span>501 a 2.000 km</span>
+                </div>
+                <ul>
+                  <li>10% de descuento permanente</li>
+                  <li>Prioridad en reservas</li>
+                  <li>Degustaciones privadas</li>
+                  <li>Estacionamiento bonificado</li>
+                </ul>
+              </article>
+
+              <article class="tier">
+                <div class="tier-head">
+                  <h4>Pionero</h4>
+                  <span>2.001 a 5.000 km</span>
+                </div>
+                <ul>
+                  <li>15% de descuento</li>
+                  <li>Menú degustación exclusivo anual</li>
+                  <li>Maridaje sin costo en fechas especiales</li>
+                  <li>Acceso preferencial a eventos</li>
+                </ul>
+              </article>
+
+              <article class="tier tier-featured">
+                <div class="tier-head">
+                  <h4>Leyenda Ruta 40</h4>
+                  <span>Más de 5.000 km</span>
+                </div>
+                <ul>
+                  <li>Chef’s Table</li>
+                  <li>Lanzamientos de nuevos menús</li>
+                  <li>Botella de vino en aniversarios</li>
+                  <li>Concierge gastronómico</li>
+                  <li>Regalo anual personalizado</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="promociones">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Promociones de apertura</span>
+          <h2>Una estrategia de lanzamiento con alto valor percibido.</h2>
+        </div>
+
+        <div class="promo-grid">
+          <article class="promo-card reveal">
+            <h3>Semana inaugural</h3>
+            <p>Menú degustación de siete pasos con copa de bienvenida para introducir la experiencia completa.</p>
+          </article>
+
+          <article class="promo-card reveal">
+            <h3>Reserva online</h3>
+            <p>15% de descuento durante la apertura para impulsar conversiones y primeros registros.</p>
+          </article>
+
+          <article class="promo-card reveal">
+            <h3>Club Ruta 40</h3>
+            <p>Programa de fidelización con kilómetros, niveles y beneficios que aumentan la recurrencia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="eventos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Experiencias temáticas</span>
+          <h2>Cenas mensuales dedicadas a las regiones argentinas.</h2>
+          <p>
+            La web puede comunicar un calendario de eventos rotativo para fortalecer la narrativa, generar reservas y sostener la novedad.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>Mes 1 · Norte argentino</h3>
+              <p>Sabores especiados, texturas cálidas y maridajes intensos.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>Mes 2 · Cuyo y vinos</h3>
+              <p>Menú pensado para resaltar etiquetas argentinas y cocina de altura.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>Mes 3 · Patagonia</h3>
+              <p>Productos frescos, ahumados elegantes y una estética más minimalista.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>Mes 4 · Litoral</h3>
+              <p>Sabores de río, cítricos y cocina ligera con terminación de alta gama.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="comunicacion">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Publicidad y difusión</span>
+          <h2>Una estrategia multicanal para atraer público premium.</h2>
+        </div>
+
+        <div class="channels-grid">
+          <article class="channel-card reveal">
+            <h3>Redes sociales</h3>
+            <p>Instagram, TikTok, Facebook, LinkedIn para eventos corporativos y Google Business.</p>
+          </article>
+          <article class="channel-card reveal">
+            <h3>Publicidad tradicional</h3>
+            <p>Revistas gastronómicas, Revista Lugares, Revista Brando y presencia en hoteles cinco estrellas.</p>
+          </article>
+          <article class="channel-card reveal">
+            <h3>Alianzas</h3>
+            <p>Convenios con agencias de turismo y acciones con instituciones afines al segmento premium.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pendientes">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Pendientes para cerrar el proyecto</span>
+          <h2>Lo que falta definir para dejar la web lista para publicar.</h2>
+        </div>
+
+        <div class="accordion reveal">
+          <button class="accordion-item" aria-expanded="false">
+            <span>Logo final en alta calidad</span>
+            <span class="icon">+</span>
+          </button>
+          <div class="accordion-content">
+            Necesario para reemplazar el isotipo textual y consolidar la identidad visual definitiva.
+          </div>
+
+          <button class="accordion-item" aria-expanded="false">
+            <span>Fotos reales del restaurante y de los platos</span>
+            <span class="icon">+</span>
+          </button>
+          <div class="accordion-content">
+            Permiten elevar la percepción premium y mostrar la experiencia auténtica.
+          </div>
+
+          <button class="accordion-item" aria-expanded="false">
+            <span>Dirección, horarios y WhatsApp</span>
+            <span class="icon">+</span>
+          </button>
+          <div class="accordion-content">
+            Información esencial para reservas y contacto directo.
+          </div>
+
+          <button class="accordion-item" aria-expanded="false">
+            <span>Menú definitivo con precios</span>
+            <span class="icon">+</span>
+          </button>
+          <div class="accordion-content">
+            Conviene tener una carta cargada o una versión descargable PDF para consultas.
+          </div>
+
+          <button class="accordion-item" aria-expanded="false">
+            <span>Link de reservas / motor de reservas</span>
+            <span class="icon">+</span>
+          </button>
+          <div class="accordion-content">
+            Puede vincularse a WhatsApp, Google Calendar, OpenTable o un formulario propio.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacto">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Contacto</span>
+          <h2>¿Listo para recorrer la Argentina desde la mesa?</h2>
+          <p>
+            Esta web está pensada para atraer reservas, comunicar la identidad de marca y construir comunidad alrededor de la experiencia gastronómica.
+          </p>
+        </div>
+
+        <form class="contact-form reveal">
+          <div class="form-row">
+            <input type="text" placeholder="Nombre y apellido" />
+            <input type="email" placeholder="Email" />
+          </div>
+          <input type="tel" placeholder="Teléfono / WhatsApp" />
+          <textarea rows="5" placeholder="Mensaje o consulta"></textarea>
+          <button class="btn btn-primary btn-full" type="submit">Enviar consulta</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Ruta 40</div>
+        <p>Un viaje de sabores Argentinos.</p>
+      </div>
+      <div>
+        <h4>Segmento</h4>
+        <p>Adultos de 28 a 60 años · CABA · turistas nacionales e internacionales</p>
+      </div>
+      <div>
+        <h4>Estética</h4>
+        <p>Elegante, cálida, culturalmente auténtica y premium.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
